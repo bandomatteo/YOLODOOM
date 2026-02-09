@@ -1,0 +1,2 @@
+from .match_template_detector import MatchTemplateDetector
+from .yolo_detector import YOLODetector
