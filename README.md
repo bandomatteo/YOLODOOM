@@ -18,7 +18,7 @@ This project implements a real-time computer vision bot that detects enemies in 
 Open a terminal inside the project folder:
 
 ```
-AimDoomBot
+YOLODOOM
 ```
 
 ### 1. Create virtual environment
@@ -83,24 +83,6 @@ The script will automatically use the `yolodoom` virtual environment and start t
 ---
 
 ## 🧪 Troubleshooting
-
-### Missing module errors
-
-Example:
-
-```
-No module named 'cv2'
-```
-
-Solution:
-
-```bat
-pip install opencv-python
-```
-
-Always install packages **inside the yolodoom environment**.
-
----
 
 ### Window not found error
 
